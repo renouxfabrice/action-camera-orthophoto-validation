@@ -68,7 +68,7 @@ The values below feed the preceding formulas. The "status" column distinguishes 
 |---|---|---|
 | 30 ms | 1.08 m | Reported, by analogy with a HERO4 Black |
 | 25 ms | 0.90 m | Constant still present in the software chain |
-| **26.82 ms** | **0.97 m** | **Measured on the bench on the HERO4 Silver, ± 0.02 ms — reference value** |
+| **26.9 ms** | **0.97 m** | **Measured on the bench on the HERO4 Silver, ± 0.2 ms — reference value** |
 
 **Table A.2 — Readout time: the value measured on the bench and the constants still present in the software chain,** with the displacement associated with 130 km/h. Neither constant matches the measurement.
 
@@ -222,5 +222,7 @@ Seven sessions were conducted on two bodies, with the same rig and the same anal
 Three results emerge. The first is that **readout time follows the field of view used at capture, and not the file resolution**: the wide field gives 27.01 ms at 12 MP and 26.86 ms at 7 MP, half a per cent apart, whereas the medium field gives 18.29 ms. This is consistent with how a rolling-shutter sensor works — the field decides the portion actually read, the resolution being merely a subsampling applied after the read. Without the wide-field session at 7 MP, the two causes remained confounded.
 
 The second is that the medium field reads about **68 %** of the sensor height, the ratio of the two readout times. The third is that the medium-field value was reproduced to the second decimal by two independent sessions, of 125 and 249 photographs, **conducted on consecutive days**.
+
+The 4,000 × 3,000 photo mode — the wide-field row at 12 MP — was additionally the subject of two dedicated diffusing-ball series, whose reference value is **26.9 ms ± 0.2 ms**. The 27.01 ms raw mean reported here falls inside that interval: it is 26.9 ± 0.2 ms that should be cited, a single session's mean being only one determination of it.
 
 The practical consequence fits in one line: the value to declare to the photogrammetry software depends on the field used and on nothing else — **18 ms in medium field and 27 ms in wide field for the HERO4 Silver, 21 ms for the HERO13 Black whatever its digital lens.**

@@ -69,15 +69,15 @@ $$d = v \times T_r$$
 
 where *d* is the displacement during readout, *v* the ground speed and *T<sub>r</sub>* the sensor readout time. This distance is not directly a photogrammetric error on the ground: the final effect also depends on the viewing geometry, the aircraft's rotations, the overlap and the photogrammetric processing. It nonetheless provides a simple indicator for comparing camera and mission configurations.
 
-For the GoPro HERO4 Silver used here, the readout time measured on the bench is 26.82 ms in the mode studied. By way of example, at a speed of 36.1 m/s, i.e. 130 km/h, the platform moves during that readout by:
+For the GoPro HERO4 Silver used here, the readout time measured on the bench is 26.9 ± 0.2 ms in the mode studied. By way of example, at a speed of 36.1 m/s, i.e. 130 km/h, the platform moves during that readout by:
 
-$$d = 36.1 \times 0.02682 \approx 0.97\ \text{m}$$
+$$d = 36.1 \times 0.0269 \approx 0.97\ \text{m}$$
 
 Referred to the GSD computed at nadir, equal to 53 mm in the configuration shown, that displacement corresponds to about 18 pixels. This number does not mean that the orthophoto will mechanically carry an 18-pixel error: it is an indicator of displacement during readout, before the full geometry and the processing are taken into account. It does show, however, that readout time can become an important parameter for a camera used at high speed.
 
 ![Figure 3.3](figures/figure_3_3.png)
 
-**Figure 3.3 — Simultaneous or successive reading of the sensor.** At 36.1 m/s, a 26.82 ms readout corresponds to 0.97 m of platform displacement; this distance is not the error measured on the orthophoto. Author's diagram and calculations.
+**Figure 3.3 — Simultaneous or successive reading of the sensor.** At 36.1 m/s, a 26.9 ms readout corresponds to 0.97 m of platform displacement; this distance is not the error measured on the orthophoto. Author's diagram and calculations.
 
 The literature provides the framework for modelling this effect. Vautherin et al. (2016) study the influence of the rolling shutter on photogrammetric precision and show that camera motion can be integrated into the adjustment model. Their work includes trials with a GoPro HERO4 Black; that value must not, however, be equated without verification with the readout time of the HERO4 Silver used here.
 
@@ -97,7 +97,7 @@ The principle is to photograph an LED whose flashing rate is set. Since the sens
 
 | Camera | Capture mode | Readout time | Status |
 |---|---|---|---|
-| HERO4 Silver | Single photo, 4,000 × 3,000 | 26.82 ± 0.02 ms | Measured on the bench per the protocol described in the annexes |
+| HERO4 Silver | Single photo, 4,000 × 3,000 | 26.9 ± 0.2 ms | Measured on the bench per the protocol described in the annexes |
 | HERO4 Silver | Time Lapse photo, 1 s | 26.9 ms | Measured on the bench; mode used for the drone flight |
 | HERO4 Silver | Single photo, medium field, 7 MP | 18.3 ms | Measured on the bench; no instrumented flight in this mode |
 | HERO13 Black | Wide and Linear photo | 20.8 ms in both modes | Measured on the bench; no instrumented flight |

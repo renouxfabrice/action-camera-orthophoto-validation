@@ -68,7 +68,7 @@ Les valeurs ci-dessous alimentent les formules précédentes. La colonne « stat
 |---|---|---|
 | 30 ms | 1,08 m | Rapporté, par analogie avec une HERO4 Black |
 | 25 ms | 0,90 m | Constante encore présente dans la chaîne logicielle |
-| **26,82 ms** | **0,97 m** | **Mesuré au banc sur la HERO4 Silver, ± 0,02 ms — valeur de référence** |
+| **26,9 ms** | **0,97 m** | **Mesuré au banc sur la HERO4 Silver, ± 0,2 ms — valeur de référence** |
 
 **Tableau A.2 — Temps de lecture : la valeur mesurée au banc et les constantes encore présentes dans la chaîne logicielle,** avec le déplacement associé à 130 km/h. Aucune des deux constantes ne correspond à la mesure.
 
@@ -222,5 +222,7 @@ Sept séances ont été conduites sur deux boîtiers, avec le même montage et l
 Trois résultats s'en dégagent. Le premier est que **le temps de lecture suit le champ employé à la prise de vue, et non la définition du fichier** : le champ large donne 27,01 ms en 12 Mpx et 26,86 ms en 7 Mpx, soit un demi pour cent d'écart, alors que le champ moyen donne 18,29 ms. C'est cohérent avec le fonctionnement d'un capteur à obturateur déroulant — le champ décide de la portion réellement lue, la définition n'étant qu'un sous-échantillonnage appliqué après la lecture. Sans la séance en champ large à 7 Mpx, les deux causes restaient confondues.
 
 Le deuxième est que le champ moyen lit environ **68 %** de la hauteur du capteur, rapport des deux temps de lecture. Le troisième est que la valeur du champ moyen a été reproduite à la deuxième décimale par deux séances indépendantes, de 125 et 249 photographies, **conduites deux jours de suite**.
+
+Le mode photo 4 000 × 3 000 — la ligne du champ large en 12 Mpx — a par ailleurs fait l'objet de deux séries dédiées au banc à boule diffusante, dont la valeur de référence est **26,9 ms ± 0,2 ms**. La moyenne brute de 27,01 ms reportée ici tombe dans cet intervalle : c'est 26,9 ± 0,2 ms qu'il faut citer, la moyenne d'une séance isolée n'en étant qu'une détermination.
 
 La conséquence pratique tient en une ligne : la valeur à déclarer au logiciel de photogrammétrie dépend du champ employé et de rien d'autre — **18 ms en champ moyen et 27 ms en champ large pour la HERO4 Silver, 21 ms pour la HERO13 Black quel que soit son objectif numérique.**

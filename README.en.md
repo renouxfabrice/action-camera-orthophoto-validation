@@ -30,7 +30,7 @@ two sensors are read the same way.
 ![Simultaneous or successive reading of the sensor](figures/rolling_shutter_theoretical_effect.png)
 
 **Figure 2 — Simultaneous or successive reading of the sensor.** At 36.1 m/s, a
-26.82 ms readout corresponds to 0.97 m of platform displacement; this distance
+26.9 ms readout corresponds to 0.97 m of platform displacement; this distance
 is not the error measured on the orthophoto. Author's diagram and calculations.
 
 So I built a measurement bench. This repository holds the bench, its protocol,
@@ -75,6 +75,11 @@ selected, not the resolution of the file.** In wide field, 12 Mpx and 7 Mpx give
 the same value to within half a per cent (27.01 and 26.86 ms). In medium field,
 a third is lost (18.29 ms): the sensor then reads only about 68 % of its height,
 and the resolution is merely a downsampling applied after the readout.
+
+The value to quote for that mode — 4,000 × 3,000 photo, wide field — is
+**26.9 ms ± 0.2 ms**, established by two independent diffusing-ball bench
+series ([detail](docs/protocols/rolling_shutter_measurement.md)). The 27.01 ms
+in the table is a single session's raw mean, which falls inside that interval.
 
 Worth remembering: a readout time should never be quoted for a camera model
 alone, without stating the capture mode.

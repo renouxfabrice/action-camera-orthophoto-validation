@@ -32,7 +32,7 @@ autre modèle, c'est supposer que deux capteurs se lisent de la même façon.
 ![Lecture simultanée ou successive du capteur](figures/rolling_shutter_theoretical_effect.png)
 
 **Figure 2 — Lecture simultanée ou successive du capteur.** À 36,1 m/s, une
-lecture de 26,82 ms correspond à 0,97 m de déplacement de la plateforme ; cette
+lecture de 26,9 ms correspond à 0,97 m de déplacement de la plateforme ; cette
 distance n'est pas l'erreur mesurée sur l'orthophoto. Schéma et calculs de
 l'auteur.
 
@@ -79,6 +79,12 @@ choisi, pas de la résolution du fichier.** En champ large, 12 Mpx et 7 Mpx
 donnent la même valeur à un demi pour cent près (27,01 et 26,86 ms). En champ
 moyen, on perd un tiers (18,29 ms) : le capteur ne lit alors qu'environ 68 % de
 sa hauteur, et la résolution n'est qu'une réduction faite après la lecture.
+
+La valeur à citer pour ce mode — photo 4 000 × 3 000, champ large — est
+**26,9 ms ± 0,2 ms**, établie par deux séries indépendantes au banc à boule
+diffusante ([détail](docs/protocols/MESURES.md#valeur-retenue)). Les 27,01 ms
+du tableau sont la moyenne brute d'une seule séance, comprise dans cet
+intervalle.
 
 À garder en tête : une valeur de temps de lecture ne doit jamais être donnée
 pour un modèle de caméra seul, sans préciser le mode de prise de vue.

@@ -69,15 +69,15 @@ $$d = v \times T_r$$
 
 où *d* désigne le déplacement pendant la lecture, *v* la vitesse sol et *T<sub>r</sub>* le temps de lecture du capteur. Cette distance ne constitue pas directement une erreur photogrammétrique au sol : l'effet final dépend aussi de la géométrie de prise de vue, des rotations de l'aéronef, du recouvrement et du traitement photogrammétrique. Elle fournit néanmoins un indicateur simple pour comparer des configurations de caméra et de mission.
 
-Pour la GoPro HERO4 Silver utilisée ici, le temps de lecture mesuré au banc est de 26,82 ms dans le mode étudié. À titre d'exemple, à une vitesse de 36,1 m/s, correspondant à 130 km/h, la plateforme se déplace pendant cette lecture de :
+Pour la GoPro HERO4 Silver utilisée ici, le temps de lecture mesuré au banc est de 26,9 ± 0,2 ms dans le mode étudié. À titre d'exemple, à une vitesse de 36,1 m/s, correspondant à 130 km/h, la plateforme se déplace pendant cette lecture de :
 
-$$d = 36{,}1 \times 0{,}02682 \approx 0{,}97\ \text{m}$$
+$$d = 36{,}1 \times 0{,}0269 \approx 0{,}97\ \text{m}$$
 
 Rapporté au GSD calculé au nadir, égal à 53 mm dans la configuration représentée, ce déplacement correspond à environ 18 pixels. Ce nombre ne signifie pas que l'orthophoto comportera mécaniquement une erreur de 18 pixels : il s'agit d'un indicateur de déplacement pendant la lecture, avant prise en compte de la géométrie complète et du traitement. Il montre toutefois que le temps de lecture peut devenir un paramètre important pour une caméra utilisée à grande vitesse.
 
 ![Figure 3.3](figures/figure_3_3.png)
 
-**Figure 3.3 — Lecture simultanée ou successive du capteur.** À 36,1 m/s, une lecture de 26,82 ms correspond à 0,97 m de déplacement de la plateforme ; cette distance n'est pas l'erreur mesurée sur l'orthophoto. Schéma et calculs de l'auteur.
+**Figure 3.3 — Lecture simultanée ou successive du capteur.** À 36,1 m/s, une lecture de 26,9 ms correspond à 0,97 m de déplacement de la plateforme ; cette distance n'est pas l'erreur mesurée sur l'orthophoto. Schéma et calculs de l'auteur.
 
 La littérature fournit le cadre de modélisation de cet effet. Vautherin et al. (2016) étudient l'influence de l'obturateur déroulant sur la précision photogrammétrique et montrent que le mouvement de la caméra peut être intégré au modèle d'ajustement. Leur travail comporte notamment des essais avec une GoPro HERO4 Black ; cette valeur ne doit toutefois pas être assimilée sans vérification au temps de lecture de la HERO4 Silver utilisée ici.
 
@@ -97,7 +97,7 @@ Le principe consiste à photographier une diode dont le clignotement est réglé
 
 | Caméra | Mode de capture | Temps de lecture | Statut |
 |---|---|---|---|
-| HERO4 Silver | Photo simple, 4 000 × 3 000 | 26,82 ± 0,02 ms | Mesuré au banc selon le protocole décrit en annexe |
+| HERO4 Silver | Photo simple, 4 000 × 3 000 | 26,9 ± 0,2 ms | Mesuré au banc selon le protocole décrit en annexe |
 | HERO4 Silver | Photo Time Lapse 1 s | 26,9 ms | Mesuré au banc ; mode utilisé lors du vol drone |
 | HERO4 Silver | Photo simple, champ moyen, 7 Mpx | 18,3 ms | Mesuré au banc ; pas de vol instrumenté dans ce mode |
 | HERO13 Black | Photo Wide et Linear | 20,8 ms dans les deux modes | Mesuré au banc ; pas de vol instrumenté |
